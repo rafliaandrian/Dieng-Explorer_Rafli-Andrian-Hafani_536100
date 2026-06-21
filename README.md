@@ -1,59 +1,155 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://img.icons8.com/fluency/96/mountain.png" width="90" alt="Dieng Explorer Logo">
 </p>
 
-## About Laravel
+<h1 align="center">🏔️ Dieng Explorer</h1>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+  <b>Sistem Informasi Geografis Pariwisata Dataran Tinggi Dieng</b><br>
+  Discover the Highland of Dieng
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=flat&logo=laravel&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-PostGIS-336791?style=flat&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Leaflet.js-Map-199900?style=flat&logo=leaflet&logoColor=white">
+  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat&logo=bootstrap&logoColor=white">
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat">
+</p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 📖 Tentang Proyek
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+**Dieng Explorer** adalah aplikasi WebGIS (Web-based Geographic Information System) yang dirancang untuk memetakan dan mengelola data pariwisata di kawasan Dataran Tinggi Dieng, Jawa Tengah. Aplikasi ini dikembangkan sebagai tugas responsi mata kuliah **Pemrograman Geospasial Web Lanjut (PGWL)**, Program Studi D4 Sistem Informasi Geografis, Universitas Gadjah Mada.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Pengguna dapat memetakan **titik wisata**, **jalur wisata**, dan **kawasan wisata** secara interaktif, lengkap dengan kategori, deskripsi, dan dokumentasi foto — semuanya tersimpan dalam database spasial PostgreSQL + PostGIS.
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## ✨ Fitur Utama
 
-### Premium Partners
+- 🗺️ **Peta Interaktif** — digitasi titik, jalur, dan kawasan wisata langsung di peta menggunakan Leaflet.js & Leaflet Draw
+- ⌨️ **Input Koordinat Manual** — tambahkan titik wisata dengan mengisi koordinat latitude/longitude secara langsung
+- 🏷️ **Kategori Wisata** — klasifikasi data:
+  - Titik: Destinasi Wisata, Penginapan, Kuliner, Tempat Ibadah, Fasilitas Umum
+  - Jalur: Jalur Pendakian, Jalur Kendaraan
+- ✏️ **Edit Geometri** — geser titik, garis, dan poligon langsung di peta saat mengedit data
+- 📊 **Tabel Data** — rekap seluruh data wisata dengan fitur pencarian & paginasi (DataTables)
+- 🔐 **Autentikasi** — sistem login & register menggunakan Laravel Breeze
+- 📸 **Upload Foto** — dokumentasi visual untuk setiap data wisata
+- 🧭 **Legenda Peta & Lokasi Saya** — navigasi peta dengan legenda kategori dan deteksi lokasi pengguna (geolocation)
+- 📱 **Responsif** — tampilan menyesuaikan perangkat desktop maupun mobile
+- 📈 **Dashboard Statistik** — grafik jumlah data per kategori menggunakan Chart.js
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## 🛠️ Teknologi yang Digunakan
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Teknologi | Fungsi |
+|---|---|
+| [Laravel 12](https://laravel.com) | Backend framework (PHP) |
+| [PostgreSQL + PostGIS](https://postgis.net) | Database spasial |
+| [Leaflet.js](https://leafletjs.com) + Leaflet Draw | Peta interaktif & digitasi |
+| [Bootstrap 5](https://getbootstrap.com) | UI framework |
+| [Laravel Breeze](https://laravel.com/docs/starter-kits) | Autentikasi (login & register) |
+| [DataTables](https://datatables.net) | Tabel data interaktif |
+| [Chart.js](https://www.chartjs.org) | Visualisasi grafik statistik |
+| [Font Awesome](https://fontawesome.com) | Ikon |
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 📂 Struktur Data
 
-## Security Vulnerabilities
+| Layer | Geometry | Atribut |
+|---|---|---|
+| Titik Wisata | Point | nama, kategori, deskripsi, foto |
+| Jalur Wisata | LineString | nama, kategori, deskripsi, foto |
+| Kawasan Wisata | Polygon | nama, deskripsi, foto |
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 🚀 Instalasi & Menjalankan Proyek
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Prasyarat
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- PostgreSQL dengan ekstensi PostGIS
+
+### Langkah Instalasi
+
+```bash
+# 1. Clone repository
+git clone https://github.com/username/dieng-explorer.git
+cd dieng-explorer
+
+# 2. Install dependency PHP
+composer install
+
+# 3. Install dependency JavaScript
+npm install
+
+# 4. Copy environment file
+cp .env.example .env
+
+# 5. Generate application key
+php artisan key:generate
+```
+
+### Konfigurasi Database
+
+Buat database baru di PostgreSQL dan aktifkan ekstensi PostGIS:
+
+```sql
+CREATE DATABASE webgis_dieng;
+CREATE EXTENSION IF NOT EXISTS postgis;
+```
+
+Sesuaikan konfigurasi `.env`:
+
+```env
+DB_CONNECTION=pgsql
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_DATABASE=webgis_dieng
+DB_USERNAME=postgres
+DB_PASSWORD=your_password
+```
+
+### Migrasi & Jalankan
+
+```bash
+# Jalankan migrasi database
+php artisan migrate
+
+# Buat symbolic link untuk storage
+php artisan storage:link
+
+# Build asset frontend
+npm run build
+
+# Jalankan server
+php artisan serve
+```
+
+Buka aplikasi di **http://localhost:8000**
+
+---
+
+## 👤 Profil Pengembang
+
+**Rafli Andrian Hafani**
+D4 Sistem Informasi Geografis — Angkatan 2024
+Universitas Gadjah Mada
+Mata Kuliah: Pemrograman Geospasial Web Lanjut (PGWL)
+
+---
+
+## 📄 Lisensi
+
+Proyek ini dibuat untuk keperluan tugas akademik dan bersifat open-source untuk pembelajaran.
+
+---
+
+<p align="center">Made with 🏔️ for Dataran Tinggi Dieng</p>
